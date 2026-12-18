@@ -1,4 +1,4 @@
-# # /vendor/
-# /var/*.sqlite
-# /var/*.sqlite-*
-# /.env
+/vendor/
+/var/*.sqlite
+/var/*.sqlite-*
+/.env

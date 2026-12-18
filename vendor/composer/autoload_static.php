@@ -15,9 +15,9 @@ class ComposerStaticInit47e9d8e847d2d5623f8a66468eaef8da
         array (
             'flight\\' => 7,
         ),
-        'A' => 
+        'B' => 
         array (
-            'App\\' => 4,
+            'Bungalows\\' => 10,
         ),
     );
 
@@ -26,7 +26,7 @@ class ComposerStaticInit47e9d8e847d2d5623f8a66468eaef8da
         array (
             0 => __DIR__ . '/..' . '/flightphp/core/flight',
         ),
-        'App\\' => 
+        'Bungalows\\' => 
         array (
             0 => __DIR__ . '/../..' . '/src',
         ),

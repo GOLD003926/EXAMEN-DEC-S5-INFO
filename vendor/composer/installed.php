@@ -1,10 +1,10 @@
 <?php return array(
     'root' => array(
-        'name' => 'gold003926/examen-dec-s5-info',
-        'pretty_version' => '1.0.0+no-version-set',
-        'version' => '1.0.0.0',
-        'reference' => null,
-        'type' => 'project',
+        'name' => 'itu/bungalows-nosy-be',
+        'pretty_version' => 'dev-main',
+        'version' => 'dev-main',
+        'reference' => '432afe15f08b077d8aa570ea53527a22baea55c1',
+        'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
         'dev' => true,
@@ -19,11 +19,11 @@
             'aliases' => array(),
             'dev_requirement' => false,
         ),
-        'gold003926/examen-dec-s5-info' => array(
-            'pretty_version' => '1.0.0+no-version-set',
-            'version' => '1.0.0.0',
-            'reference' => null,
-            'type' => 'project',
+        'itu/bungalows-nosy-be' => array(
+            'pretty_version' => 'dev-main',
+            'version' => 'dev-main',
+            'reference' => '432afe15f08b077d8aa570ea53527a22baea55c1',
+            'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
             'dev_requirement' => false,
